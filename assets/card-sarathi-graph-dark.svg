@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-labelledby="t d">
+  <title id="t">sarathi-graph</title>
+  <desc id="d">Privacy-first knowledge-graph memory for agents. Literal names plus local embeddings. Owner-only, fails closed. Publishes what didn't help. Written in Python.</desc>
+  <style>
+    .title { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E8F5EC; }
+    .arrow { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #7BE495; }
+    .desc { font: 400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A8C7B4; }
+    .lang { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A8C7B4; }
+    .m-lines line { stroke: #1F3D2E; stroke-width: 1.5; }.m-dot { fill: #0B1410; stroke: #12B886; stroke-width: 1.6; }.m-hot { fill: #7BE495; animation: glow 3s ease-in-out infinite; }@keyframes glow { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".5" y=".5" width="399" height="169" rx="12" fill="#0B1410" stroke="#1F3D2E"/>
+  <rect x="24" y="0" width="40" height="3" rx="1.5" fill="#12B886"/>
+  <text x="24" y="44" class="title">sarathi-graph <tspan class="arrow">↗</tspan></text>
+  <g class="m-lines"><line x1="320" y1="30" x2="352" y2="22"/><line x1="352" y1="22" x2="372" y2="46"/><line x1="372" y1="46" x2="340" y2="58"/><line x1="340" y1="58" x2="320" y2="30"/><line x1="340" y1="58" x2="306" y2="52"/><line x1="320" y1="30" x2="306" y2="52"/><line x1="352" y1="22" x2="340" y2="58"/></g><circle cx="320" cy="30" r="3.5" class="m-dot"/><circle cx="352" cy="22" r="3.5" class="m-dot"/><circle cx="372" cy="46" r="3.5" class="m-dot"/><circle cx="340" cy="58" r="5" class="m-hot"/><circle cx="306" cy="52" r="3.5" class="m-dot"/>
+  <text y="88" class="desc"><tspan x="24" dy="0">Privacy-first knowledge-graph memory for agents.</tspan><tspan x="24" dy="21">Literal names plus local embeddings. Owner-only,</tspan><tspan x="24" dy="21">fails closed. Publishes what didn't help.</tspan></text>
+  <circle cx="30" cy="147" r="6" fill="#3572A5"/>
+  <text x="43" y="151.5" class="lang">Python</text>
+</svg>

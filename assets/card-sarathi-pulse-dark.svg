@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-labelledby="t d">
+  <title id="t">sarathi-pulse</title>
+  <desc id="d">Read-only macOS menu bar companion for the Hermes agent. Liquid Glass, no network, 300+ tests. Written in Swift.</desc>
+  <style>
+    .title { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E8F5EC; }
+    .arrow { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #7BE495; }
+    .desc { font: 400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A8C7B4; }
+    .lang { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A8C7B4; }
+    .m-bar { fill: #10241A; stroke: #1F3D2E; }.m-ico { fill: #5E8270; }.m-live { fill: #7BE495; }.m-ring { fill: none; stroke: #7BE495; stroke-width: 1.4; transform-box: fill-box; transform-origin: center; animation: ping 2.6s ease-out infinite; }@keyframes ping { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(2.4); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".5" y=".5" width="399" height="169" rx="12" fill="#0B1410" stroke="#1F3D2E"/>
+  <rect x="24" y="0" width="40" height="3" rx="1.5" fill="#12B886"/>
+  <text x="24" y="44" class="title">sarathi-pulse <tspan class="arrow">↗</tspan></text>
+  <rect x="290" y="26" width="88" height="22" rx="6" class="m-bar"/><rect x="300" y="34" width="10" height="6" rx="1.5" class="m-ico"/><rect x="318" y="34" width="14" height="6" rx="1.5" class="m-ico"/><circle cx="364" cy="37" r="4" class="m-ring"/><circle cx="364" cy="37" r="4" class="m-live"/>
+  <text y="88" class="desc"><tspan x="24" dy="0">Read-only macOS menu bar companion for the</tspan><tspan x="24" dy="21">Hermes agent. Liquid Glass, no network,</tspan><tspan x="24" dy="21">300+ tests.</tspan></text>
+  <circle cx="30" cy="147" r="6" fill="#F05138"/>
+  <text x="43" y="151.5" class="lang">Swift</text>
+</svg>

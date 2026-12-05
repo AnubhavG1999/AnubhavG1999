@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-labelledby="t d">
+  <title id="t">wimmelstadt</title>
+  <desc id="d">A living miniature city where my 1/64 diecast collection drives around. 3D isometric, and yes, the cars have places to be. Written in TypeScript.</desc>
+  <style>
+    .title { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0B3D2E; }
+    .arrow { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0E8A5F; }
+    .desc { font: 400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2F5E4A; }
+    .lang { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2F5E4A; }
+    .m-top { fill: #E3F4E8; stroke: #B9DCC6; }.m-l { fill: #B9DCC6; }.m-r { fill: #B9DCC6; opacity: .7; }.m-road { stroke: #7FA893; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }.m-car { fill: #0E8A5F; animation: iso 6s ease-in-out infinite alternate; }@keyframes iso { from { transform: translate(-12px, -6px); } to { transform: translate(12px, 6px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".5" y=".5" width="399" height="169" rx="12" fill="#F4FBF6" stroke="#B9DCC6"/>
+  <rect x="24" y="0" width="40" height="3" rx="1.5" fill="#0B5D44"/>
+  <text x="24" y="44" class="title">wimmelstadt <tspan class="arrow">↗</tspan></text>
+  <path d="M340 14 L378 33 L340 52 L302 33 Z" class="m-top"/><path d="M302 33 L340 52 V62 L302 43 Z" class="m-l"/><path d="M378 33 L340 52 V62 L378 43 Z" class="m-r"/><path d="M321 23.5 L359 42.5" class="m-road"/><g class="m-car"><path d="M335 32 L343 36 L347 34 L339 30 Z"/><path d="M337 31 L341 33 L343 32 L339 30 Z" opacity=".6"/></g>
+  <text y="88" class="desc"><tspan x="24" dy="0">A living miniature city where my 1/64 diecast</tspan><tspan x="24" dy="21">collection drives around. 3D isometric, and</tspan><tspan x="24" dy="21">yes, the cars have places to be.</tspan></text>
+  <circle cx="30" cy="147" r="6" fill="#3178C6"/>
+  <text x="43" y="151.5" class="lang">TypeScript</text>
+</svg>

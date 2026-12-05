@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-labelledby="t d">
+  <title id="t">Our-Little-World</title>
+  <desc id="d">A pixel-art room for two. Made by Pratiksha, extended by me: shared map, memories, letters, music, live across two cities. Written in JavaScript.</desc>
+  <style>
+    .title { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0B3D2E; }
+    .arrow { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0E8A5F; }
+    .desc { font: 400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2F5E4A; }
+    .lang { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2F5E4A; }
+    .m-wall { fill: #E3F4E8; }.m-floor { fill: #B9DCC6; }.m-win { fill: #0E8A5F; opacity: .35; }.m-px { fill: #7FA893; }.m-a, .m-b { fill: #0E8A5F; }.m-link { stroke: #0B5D44; stroke-width: 1.5; stroke-dasharray: 2 2; animation: flow 1.6s linear infinite; }@keyframes flow { to { stroke-dashoffset: -8; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".5" y=".5" width="399" height="169" rx="12" fill="#F4FBF6" stroke="#B9DCC6"/>
+  <rect x="24" y="0" width="40" height="3" rx="1.5" fill="#0B5D44"/>
+  <text x="24" y="44" class="title">Our-Little-World <tspan class="arrow">↗</tspan></text>
+  <rect x="300" y="16" width="76" height="36" class="m-wall" shape-rendering="crispEdges"/><rect x="300" y="52" width="76" height="12" class="m-floor" shape-rendering="crispEdges"/><rect x="308" y="24" width="16" height="12" class="m-win" shape-rendering="crispEdges"/><rect x="348" y="24" width="16" height="12" class="m-win" shape-rendering="crispEdges"/><rect x="328" y="44" width="20" height="8" class="m-px" shape-rendering="crispEdges"/><line x1="318" y1="48" x2="358" y2="48" class="m-link"/><rect x="312" y="44" width="8" height="8" class="m-a" shape-rendering="crispEdges"/><rect x="356" y="44" width="8" height="8" class="m-b" shape-rendering="crispEdges"/>
+  <text y="88" class="desc"><tspan x="24" dy="0">A pixel-art room for two. Made by Pratiksha,</tspan><tspan x="24" dy="21">extended by me: shared map, memories, letters,</tspan><tspan x="24" dy="21">music, live across two cities.</tspan></text>
+  <circle cx="30" cy="147" r="6" fill="#F1E05A"/>
+  <text x="43" y="151.5" class="lang">JavaScript</text>
+</svg>
