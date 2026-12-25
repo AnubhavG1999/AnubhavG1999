@@ -5,7 +5,7 @@
 </picture>
 
 I build tools for AI agents that remember things carefully, mostly for **Sarathi**, my personal AI companion running on the Hermes agent.
-CS + Chemistry at UIUC, co-founder of Avenir Project Controls, ex-TCS. Chicago, IL.
+CS + Chemistry at UIUC, building Avenir Project Controls, ex-TCS. Chicago, IL.
 
 ### Building now
 
